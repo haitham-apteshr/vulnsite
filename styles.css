@@ -1,0 +1,250 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body { 
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  background: linear-gradient(135deg, #ffeef8 0%, #fff5f8 100%);
+  min-height: 100vh;
+}
+
+header { 
+  background: linear-gradient(135deg, #d4145a 0%, #e91e63 100%);
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+header h1 { 
+  color: white;
+  font-size: 2.5em;
+  font-weight: 300;
+  letter-spacing: 2px;
+}
+
+nav { 
+  background: white;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav a {
+  color: #d4145a;
+  text-decoration: none;
+  padding: 10px 20px;
+  margin: 0 5px;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+nav a:hover {
+  background: #d4145a;
+  color: white;
+}
+
+main {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+h2 {
+  color: #d4145a;
+  font-size: 2em;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.hero {
+  background: white;
+  border-radius: 15px;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.hero p {
+  font-size: 1.2em;
+  color: #666;
+  line-height: 1.8;
+}
+
+.featured-products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.product-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.product-image {
+  width: 100%;
+  height: 250px;
+  background: linear-gradient(135deg, #ffeef8 0%, #ffe0f0 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 80px;
+  border-bottom: 3px solid #d4145a;
+}
+
+.product-info {
+  padding: 20px;
+  text-align: center;
+}
+
+.product-info h3 {
+  color: #333;
+  margin-bottom: 10px;
+  font-size: 1.3em;
+}
+
+.product-info .price {
+  color: #d4145a;
+  font-size: 1.4em;
+  font-weight: bold;
+}
+
+.catalog-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  padding: 0;
+}
+
+.catalog-list li {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  transition: transform 0.3s ease;
+}
+
+.catalog-list li:hover {
+  transform: translateX(5px);
+}
+
+.catalog-icon {
+  font-size: 50px;
+  min-width: 70px;
+  height: 70px;
+  background: linear-gradient(135deg, #ffeef8 0%, #ffe0f0 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.catalog-details {
+  flex: 1;
+}
+
+.catalog-details strong {
+  color: #333;
+  font-size: 1.2em;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.catalog-details .price {
+  color: #d4145a;
+  font-size: 1.3em;
+  font-weight: bold;
+}
+
+form {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+form label {
+  display: block;
+  margin: 20px 0 8px;
+  color: #333;
+  font-weight: 500;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ffe0f0;
+  border-radius: 8px;
+  font-size: 1em;
+  transition: border-color 0.3s ease;
+}
+
+form input:focus, form textarea:focus {
+  outline: none;
+  border-color: #d4145a;
+}
+
+button[type="submit"], button[name="Login"] {
+  background: linear-gradient(135deg, #d4145a 0%, #e91e63 100%);
+  color: white;
+  padding: 15px 40px;
+  border: none;
+  border-radius: 25px;
+  font-size: 1.1em;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  font-weight: 500;
+}
+
+button[type="submit"]:hover, button[name="Login"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(212, 20, 90, 0.3);
+}
+
+.error { 
+  color: #d32f2f;
+  background: #ffebee;
+  padding: 15px;
+  border: 1px solid #ef5350;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 60px;
+}
+
+footer small {
+  font-size: 0.9em;
+  opacity: 0.8;
+}
